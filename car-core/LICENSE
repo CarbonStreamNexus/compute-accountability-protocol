@@ -1,0 +1,10 @@
+CSN-CAR Core v1.0, Release Candidate 1. Licence.
+
+Copyright 2026 Gabriel O. Esien-umo, trading as CarbonStream Nexus.
+
+1. Specification text. The specification document (DOCX, PDF) and the prose of this release are licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0), https://creativecommons.org/licenses/by-nd/4.0/. The text may be copied and redistributed in unmodified form, with attribution to CarbonStream Nexus.
+2. Code and test material. The reference tools in validator/, the test vectors in vectors/, the example inspection package, and the machine-readable schema and registries are licensed under the Apache License, Version 2.0, https://www.apache.org/licenses/LICENSE-2.0. They may be used, copied, and modified to implement and test the specification.
+3. Complete release. The normative machine-readable assets are part of the specification. A copy of the specification MUST be distributed with the release manifest (RELEASE.json) and checksums (SHA256SUMS). A PDF, DOCX, or text copy without the corresponding assets is an incomplete publication and MUST NOT be represented as the complete CSN-CAR Core v1.0 release.
+4. Test keys. The keys in vectors/test-keys-PRIVATE-TEST-ONLY.json are published for testing. They MUST NOT be used for any real record.
+5. Status. This release is a Release Candidate. It is not a ratified standard.
+6. Warranty. The material is provided without warranty of any kind.
