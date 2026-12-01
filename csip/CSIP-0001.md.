@@ -1,1 +1,62 @@
+# CSIP-0001: Editorial change class and visible review durations in Section 18
 
+| Field | Value |
+|---|---|
+| Proposal | CSIP-0001 |
+| Status | Draft, open for public review |
+| Type | Backward-compatible (minor) |
+| Author | Gabriel O. Esien-umo, Standards Editor, CarbonStream Nexus |
+| Published | 1 December 2026 |
+| Review period | 1 December to 15 December 2026 (P-CSIP-REVIEW-MINOR, 14 days) |
+| Planned release | CSN-CAR Core v1.0 RC2 (1.0.0-rc.2), 15 December 2026, after every comment has a written answer |
+| Source | Review comments D-001 and D-002, Esther Onyekachukwu Okonta |
+| Comments | GitHub issue on this proposal, or ceo@carbonstreamnexus.com |
+
+## 1. Motivation
+
+Section 18 applies the same five CSIP stages to every change. A spelling fix and a breaking change follow the same route. The review period durations are defined in the Parameter Registry, and Section 18 shows only the parameter names. This proposal adds a defined editorial class and shows the durations in the text.
+
+## 2. Specification changes
+
+1. Section 18.1: add the sentence "The weight of the process follows the class of the change (Sections 18.2 and 18.2a)."
+2. Section 18.2, stage 2, minimum duration column: "P-CSIP-REVIEW (30 days) for breaking changes. P-CSIP-REVIEW-MINOR (14 days) otherwise." Add one line under the table: "Values are shown for convenience. The Parameter Registry is authoritative."
+3. Section 18.4: show "P-CSIP-EXPEDITED (7 days)". Section 18.5: show "P-CSIP-ABANDON (90 days)".
+4. New Section 18.2a, Editorial changes (Class 0): "A change is editorial if it alters no requirement text, schema, registry value, parameter value, test vector, diagnostic or conformance outcome. Examples are spelling, formatting, correction of a broken cross-reference, and an updated informative example. An editorial change proceeds with a recorded reason, a named owner and a change-log entry. It has no public review period. A change that does not meet this definition proceeds under Section 18.2."
+5. New requirement in Section 18.6 and the requirements registry: "CAR-GOV-011 (MUST). A change processed as editorial under Section 18.2a MUST record its reason and owner in the change log, and the digests of the schema, the registries and the test vectors MUST be identical before and after the change."
+6. Document history, Appendix J (new J.7, review disposition) and release metadata updated for RC2. The requirement count moves from 258 to 259.
+
+## 3. Compatibility impact
+
+None. No schema, registry value, parameter value, test vector or diagnostic changes. No artifact that conforms to RC1 changes its conformance outcome under RC2. CAR-GOV-011 binds the change process of the Standards Editor and imposes no behavior on producers, custodians, validators or verifiers.
+
+## 4. Security impact
+
+No change to protocol security. The governance risk is that a substantive change is filed as editorial. The definition in Section 18.2a excludes requirement text, and CAR-GOV-011 gives a mechanical test: the digests of the normative assets must match before and after.
+
+## 5. Privacy impact
+
+None.
+
+## 6. Implementation
+
+No implementation change. The release tooling compares normative asset digests between RC1 and RC2 as part of the release checks.
+
+## 7. Test vectors
+
+None affected. The 46 signed vectors are unchanged and are re-run during the release checks.
+
+## 8. Migration plan
+
+None required.
+
+## 9. Rollback plan
+
+Revert Section 18 to the RC1 text, remove CAR-GOV-011 and restore the RC1 requirement count of 258.
+
+## 10. Affected profiles
+
+None.
+
+## Open request to reviewers
+
+Read Section 18.2a and report any route by which a substantive change could be filed as editorial.
