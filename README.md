@@ -34,7 +34,7 @@ This repository is intended to host:
 
 | Item | Status | Location |
 |---|---|---|
-| CSN-CAR Core v1.0 (Release Candidate 1, 1.0.0-rc.1) | Technical Review Release. Not ratified. Review window closed 22 November 2026. | `car-core/rc1/` |
+| CSN-CAR Core v1.0 (Release Candidate 1, 1.0.0-rc.1) | Technical Review Release. Not ratified. Review window closed 25 November 2026. | `car-core/rc1/` |
 | CSIP-0001: editorial change class and visible review durations for Section 18 | Draft, open for public review, 1 December to 15 December 2026 | `csip/CSIP-0001.md` |
 
 The Zenodo record of each release is the canonical copy. Files in this repository are a convenience copy.
