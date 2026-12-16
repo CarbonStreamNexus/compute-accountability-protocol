@@ -2,56 +2,44 @@
 
 Developed by CarbonStream Nexus (CSN)
 
-## Overview
+## The problem
 
-The Compute Accountability Protocol is an architectural framework for making computational activity visible, attributing responsibility, and linking computation to its physical infrastructure consequences.
+Compute is a growing share of global electricity demand, and the claims made about its energy and emissions cannot be checked. Two operators can report different figures for the same workload, and neither can show a customer, an auditor or a registry how the number was built.
 
-It addresses the gap between expanding digital computation and the governance mechanisms needed to account for the resources, infrastructure conditions, and consequences associated with that activity.
+## What this repository holds
 
-Carbon measurement may be one component of this framework, but Compute Accountability is not limited to carbon accounting.
+The CSN-CAR Core specification: an open record format for compute energy and carbon accounting. Each record states what was measured, how, with what uncertainty, and who attributed it. Records are signed, hashed and reproducible, so an independent implementation can check them.
 
-## Objectives
+Included: the specification, JSON schema, registries, 46 signed test vectors, a reference validator, and the change proposals (CSIPs) that govern revisions.
 
-The protocol's development focuses on:
+## Who it is for
 
-- **Measurement:** Representing computational activity and relevant resource consumption.
-- **Contextual intelligence:** Accounting for environmental and infrastructural conditions that affect interpretation.
-- **Attribution:** Linking computational activity to responsible entities and defined methodologies.
-- **Accountability records:** Structuring the evidence and context needed to interpret what occurred.
-- **Governance and interoperability:** Supporting consistent interpretation and responsible use across implementations.
+- **Data center and cloud operators** who need to issue records that a customer or registry can verify.
+- **Validator and registry builders** who need a deterministic format and test vectors to build against.
+- **Reviewers** who want to test the specification before it is ratified.
 
-## Repository scope
+## What to do today
 
-This repository is intended to host:
-
-- Protocol specifications and technical standards.
-- Compute Accountability Record (CAR) definitions.
-- CAPS-Core architecture and related technical models.
-- Interoperability specifications and implementation examples.
-- Open technical issues, proposals, and recorded design decisions.
+Run the reference validator on three published test vectors and open an issue describing where it breaks. It takes about 20 minutes. Contributors are credited by name.
 
 ## Current publications and open proposals
 
 | Item | Status | Location |
 |---|---|---|
-| CSN-CAR Core v1.0 (Release Candidate 1, 1.0.0-rc.1) | Technical Review Release. Not ratified. Review window closed 25 November 2026. | `car-core/rc1/` |
-| CSIP-0001: editorial change class and visible review durations for Section 18 | Draft, open for public review, 1 December to 15 December 2026 | `csip/CSIP-0001.md` |
+| CSN-CAR Core v1.0, Release Candidate 2 (1.0.0-rc.2) | Current. Technical Review Release. Not ratified. Issued 16 December 2026. | `car-core/rc2/` |
+| CSN-CAR Core v1.0, Release Candidate 1 (1.0.0-rc.1) | Superseded by RC2. Kept for reference. | `car-core/rc1/` |
+| CSIP-0001: editorial change class and visible review durations | Closed 15 December 2026 with no comments recorded. Implemented in RC2. | `csip/CSIP-0001.md` |
+| CSIP-0002: hybrid energy supply declaration | Open for public review, 16 December 2026 to 15 January 2027. | `csip/CSIP-0002.md` |
 
 The Zenodo record of each release is the canonical copy. Files in this repository are a convenience copy.
 
-## Development status
+## Status and limits
 
-The specifications and implementation approaches in this repository are subject to technical review and revision. Each document's version, status, and normative authority should be established in the document itself.
-
-An open issue or proposed change does not, by itself, modify an existing specification.
+RC2 is a release candidate. It is not ratified and has not had formal peer review. Known limits: both verifiers share one author, the seed test vectors cover 114 of 259 requirements, and the reference validator does not resolve did:web or verify RFC 3161 tokens. The review of RC1 produced seven comments from two practitioners, recorded in the review disposition note. An open issue or proposal does not by itself modify a specification.
 
 ## Contributing
 
-Technical reviewers and prospective contributors are encouraged to examine the published materials, identify ambiguities, and raise specific questions or proposals through GitHub Issues.
-
-Please support substantive proposals with clear reasoning, relevant evidence, and references to affected specification sections.
-
-The most useful contribution today is an independent check. Run the reference validator on three published test vectors and open an issue describing where it breaks. Contributors are credited by name.
+Raise specific questions or proposals through GitHub Issues. Support substantive proposals with reasoning, evidence and the affected section. Changes follow the CSIP process in Section 18 of the specification.
 
 ## Licence
 
@@ -59,9 +47,4 @@ Specification text: CC BY-ND 4.0. Validators, test vectors, schema and registrie
 
 ## Maintainer
 
-CarbonStream Nexus (CSN)
-
-Compute Accountability Infrastructure
-
-GitHub: https://github.com/CarbonStreamNexus
-Contact: ceo@carbonstreamnexus.com
+CarbonStream Nexus Limited. Contact: ceo@carbonstreamnexus.com. GitHub: https://github.com/CarbonStreamNexus
