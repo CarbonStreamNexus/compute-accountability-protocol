@@ -1,6 +1,6 @@
 # RC1 release files
 
-CSN-CAR Core v1.0, Release Candidate 1 (1.0.0-rc.1), issued 14 October 2026 as a Technical Review Release. Not ratified.
+CSN-CAR Core v1.0, Release Candidate 1 (1.0.0-rc.1), issued 14 October 2026 as a Technical Review Release. Not ratified. **Superseded by Release Candidate 2 (`car-core/rc2/`), issued 16 December 2026.** Kept for reference.
 
 | File | Content |
 |---|---|
