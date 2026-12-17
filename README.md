@@ -48,3 +48,4 @@ Specification text: CC BY-ND 4.0. Validators, test vectors, schema and registrie
 ## Maintainer
 
 CarbonStream Nexus Limited. Contact: ceo@carbonstreamnexus.com. GitHub: https://github.com/CarbonStreamNexus
+https://doi.org/10.5281/zenodo.25321374.
