@@ -10,3 +10,4 @@ RC2 implements CSIP-0001 as published: Section 18.2a (editorial change class), t
 | `CSN-CAR-Core-v1.0-RC2-bundle.zip` | The complete release: schema, registries, 46 signed test vectors, reference validator, inspection package, review material, `SHA256SUMS` and `LICENSE`. |
 
 The Zenodo record is the canonical copy of this release. These files are a convenience copy. Verify the bundle with the `SHA256SUMS` file inside the zip.
+Zenodo record (canonical copy): https://doi.org/10.5281/zenodo.25321374
